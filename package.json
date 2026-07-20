@@ -1,0 +1,31 @@
+{
+  "name": "english-vocabulary-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "verify": "npm run compile && npm run build && node scripts/verify-extension.mjs",
+    "zip": "wxt zip",
+    "compile": "tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "latest",
+    "@tanstack/react-virtual": "^3.14.6",
+    "react": "latest",
+    "react-dom": "latest",
+    "ts-fsrs": "^5.4.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/chrome": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@wxt-dev/module-react": "latest",
+    "tailwindcss": "^4.3.3",
+    "typescript": "latest",
+    "wxt": "latest"
+  }
+}
